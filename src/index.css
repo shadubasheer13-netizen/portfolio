@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #fff6e8;
+  --color-cherry: #c1121f;
+  --color-powder: #a9c6ea;
+  --color-ink: #2b1b1d;
+  --font-display: "Bricolage Grotesque", sans-serif;
+  --font-sans: "Figtree", sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { background: var(--color-cream); color: var(--color-ink); font-family: var(--font-sans); }
+
+a:focus-visible, button:focus-visible { outline: 3px solid var(--color-cherry); outline-offset: 3px; }
+
+/* One orchestrated moment: the hero text rises, then the pins land one by one. */
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes pin-in {
+  from { opacity: 0; transform: translateY(28px) rotate(var(--r, 0deg)) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) rotate(var(--r, 0deg)) scale(1); }
+}
+.rise { animation: rise 0.7s ease both; }
+.pin { transform: rotate(var(--r, 0deg)); animation: pin-in 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .rise, .pin { animation: none; }
+}
