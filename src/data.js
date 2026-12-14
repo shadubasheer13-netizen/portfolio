@@ -55,7 +55,7 @@ export const projects = [
     image: "", github: "", live: "", note: "Links coming soon",
   },
   {
-    title: "Shoe Store (E-commerce)",
+    title: "KENZZ. (E-commerce)",
     text: "A front-end e-commerce site with clickable shoe listings, a cart, login, and admin features, using json-server as a fake backend.",
     tags: ["React", "json-server"],
     emoji: "👟", bg: "bg-cherry/15", h: "h-48",
