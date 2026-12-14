@@ -48,18 +48,18 @@ export const journey = [
 // To add links: fill github / live. Empty links show a small note instead.
 export const projects = [
   {
-    title: "Quiz App",
-    text: "Answer one question at a time and see your final score. Built to practise React state for question flow and scoring.",
-    tags: ["React", "useState"],
-    emoji: "🧠", bg: "bg-powder/60", h: "h-36",
-    image: "", github: "", live: "", note: "Links coming soon",
-  },
-  {
     title: "KENZZ. (E-commerce)",
     text: "A front-end e-commerce site with clickable shoe listings, a cart, login, and admin features, using json-server as a fake backend.",
     tags: ["React", "json-server"],
     emoji: "👟", bg: "bg-cherry/15", h: "h-48",
     image: "", github: "", live: "", note: "Live demo coming soon",
+  },
+  {
+    title: "Quiz App",
+    text: "Answer one question at a time and see your final score. Built to practise React state for question flow and scoring.",
+    tags: ["React", "useState"],
+    emoji: "🧠", bg: "bg-powder/60", h: "h-36",
+    image: "", github: "", live: "", note: "Links coming soon",
   },
   {
     title: "Music Playlist Manager",
