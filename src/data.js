@@ -5,7 +5,7 @@ export const profile = {
   fullName: "Muhammed Shadin",
   role: "Frontend Developer",
   tagline:
-    "I build clean web pages, and I shoot skies and everyday moments on my phone. Still learning, always building.",
+    "I build clean web pages, and I shoot everyday moments on my phone. Still learning, always building.",
   whatsapp: "917593895401", // country code + number, no + or spaces
   email: "shadubasheer13@gmail.com",
   instagram: "shaadin.md",
