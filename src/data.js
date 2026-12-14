@@ -8,7 +8,7 @@ export const profile = {
     "I build clean web pages, and I shoot skies and everyday moments on my phone. Still learning, always building.",
   whatsapp: "917593895401", // country code + number, no + or spaces
   email: "shadubasheer13@gmail.com",
-  instagram: "sha.duui",
+  instagram: "shaadin.md",
 };
 
 export const about = [
