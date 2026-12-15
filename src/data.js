@@ -12,11 +12,12 @@ export const profile = {
 };
 
 export const about = [
-  "Hi, I'm Muhammed Shadin, a creative enthusiast with a growing interest in technology, photography, and digital creativity.",
-  "I enjoy exploring new ideas, learning new skills, and turning inspiration into something meaningful. My interests range from capturing moments through photography and experimenting with visual editing to exploring the world of programming and web development.",
-  "I'm someone who believes in continuous learning, creativity, and paying attention to the little details.",
-  "This website is my personal space on the internet: a place to share my journey, showcase my work, document what I learn, and connect with people who appreciate creativity.",
-  "I'm still growing, experimenting, and discovering new possibilities. And that's exactly what makes this journey exciting.",
+  "Hi, I'm Muhammed Shadin, also known as Shadu.",
+  "I'm a creative enthusiast with a growing interest in technology, photography, and digital creativity. Alongside my creative pursuits, I'm also a Mutha'allim, pursuing Islamic knowledge and education.",
+  "Islam is an important part of my life. I follow the Shafi'i madhhab and believe in living with faith, sincerity, discipline, and good character.",
+  "I enjoy exploring new ideas, learning new skills, and turning inspiration into something meaningful. My interests range from capturing moments through photography and experimenting with visual editing to exploring programming and web development.",
+  "This website is my personal space on the internet — a place to share my journey, showcase my work, document what I learn, and connect with people who appreciate creativity.",
+  "I'm still growing, learning, and discovering new possibilities, both in my creative journey and in my pursuit of knowledge.",
 ];
 
 export const hobbies = [
@@ -31,7 +32,7 @@ export const hobbies = [
 ];
 
 export const values = [
-  { title: "Continuous Growth", text: "There is always something new to learn." },
+  { title: "Faith", text: "Islam is an important part of my life and guides the way I approach it.  " },
   { title: "Authenticity", text: "Being genuine matters more than pretending to be perfect." },
   { title: "Creativity", text: "Good ideas deserve the effort to become reality." },
   { title: "Consistency", text: "Small steps can lead to meaningful progress." },
@@ -40,6 +41,7 @@ export const values = [
 export const journey = [
   { title: "Discovering Creativity", text: "Developed an interest in photography, visual storytelling, and creative editing. Started exploring ways to express ideas through images and videos." },
   { title: "Exploring Technology", text: "Became curious about computers, programming, and how websites and digital experiences are created." },
+  { title: "A Journey of Islamic Learning", text: "Pursuing Islamic knowledge as a Mutha'allim, studying and growing in my understanding of Islam while following the Shafi'i madhhab." },
   { title: "Learning & Experimenting", text: "Started exploring coding, web development, and different creative tools while continuously improving my visual skills." },
   { title: "Building My Digital Identity", text: "Started working towards a personal portfolio website to bring my interests, projects, and creative journey together in one place, while opening opportunities for freelance work." },
 ];
