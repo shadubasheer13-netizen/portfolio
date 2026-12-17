@@ -80,7 +80,22 @@ export default function App() {
 
       <header className="max-w-6xl mx-auto px-5 pt-14 pb-10 grid lg:grid-cols-2 gap-12 items-center">
         <div className="rise">
-          <h1 className="font-display font-extrabold text-5xl sm:text-7xl leading-[1.02]">Hi, I'm {profile.displayName}.</h1>
+          <h1 className="font-display font-extrabold text-5xl sm:text-7xl leading-[1.02]">
+            Hi, I'm {profile.displayName.slice(0, -1)}
+            <span className="relative inline-block">
+              {profile.displayName.slice(-1)}
+              <svg
+                viewBox="0 0 100 60"
+                aria-hidden="true"
+                className="absolute left-1/2 -top-[0.2em] w-[0.95em] -translate-x-1/2 -rotate-12 pointer-events-none"
+              >
+                <ellipse cx="50" cy="42" rx="48" ry="13" fill="#E9C46A" stroke="#2B1B1D" strokeWidth="3" />
+                <path d="M24 40 C24 10 76 10 76 40 Z" fill="#E9C46A" stroke="#2B1B1D" strokeWidth="3" strokeLinejoin="round" />
+                <path d="M25 33 Q50 41 75 33 L76 40 Q50 48 24 40 Z" fill="#C1121F" />
+              </svg>
+            </span>
+            .
+          </h1>
           <p className="mt-3 font-display text-2xl sm:text-3xl text-cherry font-semibold">{profile.role}</p>
           <p className="mt-5 text-lg max-w-md text-ink/80">{profile.tagline}</p>
           <div className="mt-8 flex flex-wrap gap-3">
