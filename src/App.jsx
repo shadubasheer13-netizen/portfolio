@@ -87,7 +87,7 @@ export default function App() {
               <svg
                 viewBox="0 0 100 60"
                 aria-hidden="true"
-                className="absolute left-[60%] -top-[0.2em] w-[0.95em] -translate-x-1/2 rotate-12 pointer-events-none"
+                className="absolute left-[90%] -top-[0.2em] w-[0.95em] -translate-x-1/2 rotate-12 pointer-events-none"
               >
                 <ellipse cx="50" cy="42" rx="48" ry="13" fill="#E9C46A" stroke="#2B1B1D" strokeWidth="3" />
                 <path d="M24 40 C24 10 76 10 76 40 Z" fill="#E9C46A" stroke="#2B1B1D" strokeWidth="3" strokeLinejoin="round" />
